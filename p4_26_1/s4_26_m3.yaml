@@ -1,0 +1,26 @@
+grid_size: [12, 12, 5]
+change_altitude: true
+
+start_positions:
+  - [1, 1, 0]
+  - [1, 10, 0]
+  - [10, 1, 0]
+goal_positions:
+  - [10, 10, 4]
+  - [10, 1, 4]
+  - [1, 10, 4]
+
+obstacle_cells:
+  - [ 2, 4, 2 ]
+  - [ 4, 7, 1 ]
+  - [ 6, 3, 0 ]
+  - [ 8, 6, 4 ]
+  - [ 9, 5, 3 ]
+
+discount_factor: 0.95
+step_cost: -1.0
+collision_penalty: -100.0
+goal_reward: 50.0
+max_num_steps: 200
+alpha: 2.0
+seed: 4203

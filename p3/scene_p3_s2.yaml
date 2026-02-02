@@ -1,0 +1,28 @@
+grid_size: [12, 12, 10]          # 3D 栅格
+change_altitude: true           # 26 邻居
+start_positions:
+  - [0, 0, 0]
+  - [0, 11, 0]
+  - [11, 0, 0]
+  - [11, 11, 0]
+goal_positions:
+  - [11, 11, 9]
+  - [11, 0, 9]
+  - [0, 11, 9]
+  - [0, 0, 9]
+
+# ≤5 个障碍，放在中层制造一定拥挤
+obstacle_cells:
+  - [6, 2, 5]
+  - [3, 6, 2]
+  - [6, 5, 1]
+  - [7, 6, 8]
+  - [6, 4, 7]
+
+discount_factor: 0.95
+step_cost: -1.0
+collision_penalty: -100.0
+goal_reward: 50.0
+max_num_steps: 180
+alpha: 2.0
+seed: 123

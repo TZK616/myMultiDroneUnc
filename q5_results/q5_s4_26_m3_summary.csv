@@ -1,0 +1,5 @@
+budget_s,success_rate,success_rate_ci_lo,success_rate_ci_hi,mean_return,mean_return_ci_lo,mean_return_ci_hi,mean_steps_success,mean_steps_success_ci_lo,mean_steps_success_ci_hi,n_runs
+0.25,0.65,0.441,0.859,-43.141,-65.25,-21.031,96.62,70.4,122.83,20
+0.5,0.65,0.441,0.859,-40.24,-54.049,-26.431,88.38,65.59,111.18,20
+1.0,0.65,0.441,0.859,-43.366,-55.075,-31.658,106.15,76.79,135.51,20
+2.0,0.75,0.5602,0.9398,-40.063,-54.5,-25.627,88.6,65.91,111.29,20

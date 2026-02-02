@@ -1,0 +1,5 @@
+scenario,neighbors,num_drones,budget_s,success_rate,success_rate_ci_lo,success_rate_ci_hi,mean_return,mean_return_ci_lo,mean_return_ci_hi,mean_steps_success,mean_steps_success_ci_lo,mean_steps_success_ci_hi,n_runs
+s4_26_m1,26,1,1.0,0.8,0.6247,0.9753,-15.54,-21.959,-9.121,63.31,45.18,81.45,20
+s4_26_m2,26,2,1.0,0.75,0.5602,0.9398,-25.3,-34.341,-16.258,77.2,56.66,97.74,20
+s4_26_m3,26,3,1.0,0.7,0.4992,0.9008,-36.845,-49.884,-23.807,99.14,84.57,113.71,20
+s4_26_m4,26,4,1.0,0.6,0.3853,0.8147,-35.666,-53.039,-18.294,69.92,50.68,89.15,20
